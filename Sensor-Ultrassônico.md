@@ -13,8 +13,8 @@ Essa onda viaja pelo ar. Se ela bate em algum obstáculo (uma parede, uma caixa,
 4. A recepção (Echo):
 O "olho" receptor capta esse som de volta (o eco) e faz o pino Echo do sensor mudar de estado (fica em nível alto / HIGH durante todo o tempo em que o som foi e voltou).
 5. O cálculo da distância:
-O microcontrolador mede exatamente quanto tempo o pino Echo ficou ligado. Como a velocidade do som no ar é conhecida (aproximadamente \(340 \text{ m/s}\) ou \(0,034 \text{ cm/µs}\)), faz-se a conta:
-\(\text{Distância}=\frac{\text{Tempo}\times \text{Velocidade\ do\ som}}{2}\)
+O microcontrolador mede exatamente quanto tempo o pino Echo ficou ligado. Como a velocidade do som no ar é conhecida (aproximadamente \(340 \text{ m/s}\) ou \(0,034 \{ cm/µs}\)), faz-se a conta:
+\({Distância}=\frac{\{Tempo}\times \{Velocidade\ do\ som}}{2}\)
 (Divide-se por 2 porque o tempo que o som levou inclui a ida até o objeto e a volta até o sensor)
 
 <img width="640" height="283" alt="ROBÔ NAV SENSOR HC-SR04" src="https://github.com/user-attachments/assets/3a41895f-7a18-47c2-95f3-66c3aa180d1c" />
