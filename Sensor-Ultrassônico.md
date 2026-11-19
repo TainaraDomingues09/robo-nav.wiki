@@ -18,3 +18,7 @@ O microcontrolador mede exatamente quanto tempo o pino Echo ficou ligado. Como a
 (Divide-se por 2 porque o tempo que o som levou inclui a ida até o objeto e a volta até o sensor)
 
 <img width="640" height="283" alt="ROBÔ NAV SENSOR HC-SR04" src="https://github.com/user-attachments/assets/3a41895f-7a18-47c2-95f3-66c3aa180d1c" />
+
+<img width="860" height="658" alt="Captura de tela 2026-11-19 201042" src="https://github.com/user-attachments/assets/2cea2518-d844-45d2-9ea8-049470f4f1e6" />
+<img width="400" height="181" alt="Captura de tela 2026-11-19 201121" src="https://github.com/user-attachments/assets/b916deda-3b06-43d0-963d-baa1903b5c21" />
+
